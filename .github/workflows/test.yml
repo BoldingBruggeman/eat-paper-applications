@@ -20,7 +20,7 @@ jobs:
         TMPDIR: /tmp                                           # workaround too-long-paths for OpenMPI on Mac
       steps:
       - name: Clone
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
       - name: Set up conda
         uses: conda-incubator/setup-miniconda@v3
         with:
